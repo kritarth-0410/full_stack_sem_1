@@ -1,0 +1,4 @@
+.profile-card { width: 280px; padding: 18px; border: 1px solid #ddd;
+border-radius: 12px; font-family: Arial; }
+.profile-card img { width: 72px; height: 72px; border-radius: 50%; }
+#status { display: inline-block; padding: 5px 9px; border-radius: 20px; }
