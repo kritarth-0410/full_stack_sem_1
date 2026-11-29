@@ -1,0 +1,4 @@
+.notice { width: 320px; padding: 16px; border: 1px solid #cbd5e1;
+ border-radius: 10px; font-family: Arial; }
+.notice ul { margin: 8px 0; padding-left: 22px; }
+.notice li { margin: 4px 0; }
