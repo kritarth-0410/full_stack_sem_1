@@ -1,0 +1,8 @@
+.product {
+    padding: 20px;
+    margin: 24px;
+    width: 200px;
+    background-color: bisque;
+    border-radius: 5px;
+    border: 2px solid red;
+}
